@@ -8,3 +8,4 @@ pyopenssl>=26.0.0
 h11>=0.16.0
 jinja2>=3.1.6
 grpcio>=1.86.1 # transitive dependency pinned by Aikido Autofix to remediate a vulnerability
+josepy>=2.4.0 # transitive (via hass-nabucasa -> acme); clears Aikido signature-forgery finding
