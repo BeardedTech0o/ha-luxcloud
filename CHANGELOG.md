@@ -12,6 +12,10 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 ### Fixed
 - Calculate live grid power as import minus export so imports are positive and exports are negative; report unavailable when either source reading is invalid.
 
+### Security
+- Pin the HACS and hassfest CI actions to commit SHAs instead of mutable branches.
+- Require `josepy>=2.4.0` in test requirements to clear a signature-forgery advisory.
+
 ---
 
 ## [1.0.0] — 2025-05-22

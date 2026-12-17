@@ -13,9 +13,8 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262 # v4
-      # HACS documents hacs/action@main as the supported reference; it cannot be pinned to a tag.
-      # nosemgrep: yaml.github-actions.security.github-actions-mutable-action-tag.github-actions-mutable-action-tag
-      - uses: hacs/action@main
+      # HACS publishes no release tags, so pin to a commit on main (bump deliberately).
+      - uses: hacs/action@1ebf01c408f29afcb6406bd431bc98fd8cbb15aa # main @ 2026-12-17
         with:
           category: integration
 
@@ -24,6 +23,5 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262 # v4
-      # Home Assistant documents hassfest at @master; it cannot be pinned to a tag.
-      # nosemgrep: yaml.github-actions.security.github-actions-mutable-action-tag.github-actions-mutable-action-tag
-      - uses: home-assistant/actions/hassfest@master
+      # Home Assistant publishes hassfest only on master, so pin to a commit (bump deliberately).
+      - uses: home-assistant/actions/hassfest@9e9565e68f5a70d874202871f4c4064d23814235 # master @ 2026-12-17
